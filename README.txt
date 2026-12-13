@@ -1,4 +1,4 @@
-Source Weighting and Class-Level Effects of Label-Based Calibration After Euclidean Alignment in Motor Imagery Decoding
+A Replication Study of Label-Based Centroid Calibration After Euclidean Alignment in Four-Class Motor Imagery
 Reza Mahmoodi, Vahidreza Sabzevari and Hassan Farazi
 
 Reproduction on Windows with Python 3.12.16, curl.exe, Times New Roman and CPU PyTorch
@@ -11,3 +11,7 @@ confirmatory.txt was fixed locally before new task scoring, not publicly preregi
 See https://moabb.neurotechx.com/docs/generated/moabb.datasets.Weibo2014.html and https://physionet.org/content/eegmmidb/1.0.0/ for task definitions. Weibo files come from Harvard Dataverse. The four-class meta-analysis includes A0123, P0123, W0123, once each. The hand-only contrasts are not independent replications of this estimand.
 
 neural_summary.json gives all seed means and sample SDs; net_SEED_USER.json holds paired EEGNet accuracies before and after five full-batch target epochs. Both indices start at zero. *.seeds.json indexes user, seed, then ProtoNet and MLP. Legacy single-run outputs in *.extra.json are superseded by neural_summary.json for neural models. The bias update moves all means by the same displacement. ProtoNet trains a 16-unit embedding in 300 episodes; the MLP uses 32 hidden units for 40 epochs. gaussian.json reports error and Monte Carlo standard error per coordinate under independent Gaussian shifts. The simulation uses sufficient statistics and evaluates estimation risk only.
+
+Run python pool_audit.py for the post hoc replication-only analysis, the planned synthesis, paired seed variability and the two tests on Graz 2a.
+
+After replicate.py run python runs6.py to reconstruct four-class PhysioNet test counts by run and class. See test_runs.csv. The submission PDF is exported directly from Word.
